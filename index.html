@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RM Shop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">RM Shop</div>
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <h1>Welcome to RM Shop</h1>
+  <p>Discover amazing gadgets at affordable prices.</p>
+  <button onclick="alert('Redirecting to products...')">Shop Now</button>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products">
+  <h2>Featured Products</h2>
+  <div class="product-container">
+
+   
+    <!-- Smart Watch -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=600&q=80" alt="Smart Watch">
+      <h3>Smart Watch</h3>
+      <p>₱2,500</p>
+      <button onclick="addToCart('Smart Watch')">Add to Cart</button>
+    </div>
+
+    <!-- Gaming Mouse -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1605773527852-c546a8584ea3?auto=format&fit=crop&w=600&q=80" alt="Gaming Mouse">
+      <h3>Gaming Mouse</h3>
+      <p>₱850</p>
+      <button onclick="addToCart('Gaming Mouse')">Add to Cart</button>
+    </div>
+
+    <!-- Bluetooth Speaker -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1589003077984-894e133dabab?auto=format&fit=crop&w=600&q=80" alt="Bluetooth Speaker">
+      <h3>Bluetooth Speaker</h3>
+      <p>₱1,000</p>
+      <button onclick="addToCart('Bluetooth Speaker')">Add to Cart</button>
+    </div>
+
+    <!-- Mechanical Keyboard -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=600&q=80" alt="Mechanical Keyboard">
+      <h3>Mechanical Keyboard</h3>
+      <p>₱1,800</p>
+      <button onclick="addToCart('Mechanical Keyboard')">Add to Cart</button>
+    </div>
+
+    <!-- Laptop -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80" alt="Laptop">
+      <h3>Laptop</h3>
+      <p>₱35,000</p>
+      <button onclick="addToCart('Laptop')">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <h2>Customer Reviews</h2>
+  <div class="review">
+    <p>"Great quality products and fast delivery!"</p>
+    <h4>- Jazzmine</h4>
+  </div>
+  <div class="review">
+    <p>"Affordable gadgets and excellent service."</p>
+    <h4>- Via</h4>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Email: support@rmshop.com</p>
+  <p>Phone: +63 912 345 6789</p>
+  <div class="socials">
+    <p>Facebook | Instagram | Twitter</p>
+  </div>
+  <p>Terms & Conditions | Privacy Policy</p>
+</footer>
+
+<!-- JavaScript for buttons -->
+<script>
+function addToCart(productName) {
+  alert(productName + " has been added to your cart!");
+}
+</script>
+
+</body>
+</html>
